@@ -1,0 +1,2 @@
+2026-12-18 09:25:42 | INFO    | meeranvi.audit | action=app_launch target=Google Chrome decision=blocked risk=medium reason=Not in application allowlist
+2026-12-18 09:26:44 | INFO    | meeranvi.audit | action=emergency_stop target=ui_button decision=triggered risk=high reason=Emergency stop activated

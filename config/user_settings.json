@@ -1,0 +1,121 @@
+{
+  "user_name": "Madhav",
+  "assistant_name": "MEERANVI",
+  "default_ai_provider": "gemini",
+  "fallback_ai_providers": [
+    "groq",
+    "openrouter",
+    "openai",
+    "ollama"
+  ],
+  "default_vision_provider": "gemini",
+  "default_search_provider": "duckduckgo",
+  "default_translation_provider": "ai_router",
+  "ai_providers": {
+    "gemini": {
+      "enabled": true,
+      "model": "gemini-2.5-flash",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "timeout_seconds": 30.0,
+      "max_retries": 2,
+      "rate_limit_rpm": 15,
+      "cost_per_1k_input_tokens": 0.0,
+      "cost_per_1k_output_tokens": 0.0,
+      "is_free_tier": true
+    },
+    "groq": {
+      "enabled": true,
+      "model": "llama-3.3-70b-versatile",
+      "base_url": "https://api.groq.com/openai/v1",
+      "timeout_seconds": 30.0,
+      "max_retries": 2,
+      "rate_limit_rpm": 30,
+      "cost_per_1k_input_tokens": 0.0,
+      "cost_per_1k_output_tokens": 0.0,
+      "is_free_tier": true
+    },
+    "openrouter": {
+      "enabled": true,
+      "model": "meta-llama/llama-3.3-70b-instruct:free",
+      "base_url": "https://openrouter.ai/api/v1",
+      "timeout_seconds": 30.0,
+      "max_retries": 2,
+      "rate_limit_rpm": 20,
+      "cost_per_1k_input_tokens": 0.0,
+      "cost_per_1k_output_tokens": 0.0,
+      "is_free_tier": true
+    },
+    "openai": {
+      "enabled": true,
+      "model": "gpt-4o-mini",
+      "base_url": "https://api.openai.com/v1",
+      "timeout_seconds": 30.0,
+      "max_retries": 2,
+      "rate_limit_rpm": 60,
+      "cost_per_1k_input_tokens": 0.00015,
+      "cost_per_1k_output_tokens": 0.0006,
+      "is_free_tier": false
+    },
+    "ollama": {
+      "enabled": false,
+      "model": "llama3.2:3b",
+      "base_url": "http://localhost:11434",
+      "timeout_seconds": 45.0,
+      "max_retries": 2,
+      "rate_limit_rpm": 120,
+      "cost_per_1k_input_tokens": 0.0,
+      "cost_per_1k_output_tokens": 0.0,
+      "is_free_tier": true
+    }
+  },
+  "voice": {
+    "stt_provider": "google_web",
+    "stt_language": "en-IN",
+    "tts_provider": "edge_tts",
+    "edge_voice": "en-IN-NeerjaNeural",
+    "edge_rate": "+0%",
+    "edge_pitch": "+0Hz",
+    "pyttsx3_rate": 175,
+    "pyttsx3_volume": 0.95,
+    "wake_phrase": "hey meeranvi",
+    "listen_mode": "continuous",
+    "mic_device_index": null,
+    "sample_rate": 16000,
+    "silence_threshold": 0.015,
+    "silence_duration_sec": 1.3
+  },
+  "security": {
+    "require_confirm_delete": true,
+    "require_confirm_power": true,
+    "require_confirm_install": true,
+    "require_confirm_admin": true,
+    "require_screenshot_permission": true,
+    "allow_screen_cloud_upload": false,
+    "allow_unlisted_apps": false,
+    "allowed_apps": [
+      "notepad",
+      "calc",
+      "mspaint",
+      "explorer",
+      "chrome",
+      "msedge",
+      "firefox",
+      "code",
+      "cmd",
+      "powershell",
+      "wt",
+      "vlc",
+      "spotify",
+      "taskmgr",
+      "snippingtool"
+    ],
+    "allowed_directories": [
+      "D:\\Meeranvi",
+      "C:\\Users\\mishr\\Desktop",
+      "C:\\Users\\mishr\\Documents",
+      "C:\\Users\\mishr\\Downloads"
+    ]
+  },
+  "fastapi_host": "127.0.0.1",
+  "fastapi_port": 8765
+}
